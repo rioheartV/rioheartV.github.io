@@ -60,19 +60,20 @@
     <div class="card dl-box">
       <span class="tag">Windows 10 / 11 ・ 無料</span>
       <h3>ダウンロード</h3>
-      <a class="btn btn-primary dl-btn" href="https://github.com/rioheartV/SmartPaint/releases/download/v2026.10.27/SmartPaint_2026.10.27.zip">⬇ SmartPaint をダウンロード</a>
-      <p class="dl-meta">版 2026.10.27 ・ zip 33 MB ・ Python などを入れる必要はありません</p>
+      <a class="btn btn-primary dl-btn" href="https://github.com/rioheartV/SmartPaint/releases/download/v2026.12.15/SmartPaint_2026.12.15.zip">⬇ SmartPaint をダウンロード</a>
+      <p class="dl-meta">版 2026.12.15 ・ zip 33 MB ・ Python などを入れる必要はありません</p>
       <p class="dl-meta" id="dl-count" data-repo="rioheartV/SmartPaint" hidden></p>
       <p class="dl-meta">ダウンロードの前に、下の<a href="#terms" style="text-decoration:underline">利用規約</a>を読んでください。<b>自己責任</b>で使ってください。</p>
       <p class="dl-meta" style="margin-top:10px">ファイルが本物か確かめたい時の SHA256：
-        <span class="hash">7eebbc21b38ebb6b7b71ff63233ea6b26da885da0a62abc3a214c6c4be3753d5</span></p>
+        <span class="hash">0c4d9b98e5814a72e7daef5fb069ed54c117347d6863e14967590bca3d925e4a</span></p>
     </div>
 
     <div class="stack">
       <div class="card">
         <h3>できること</h3>
         <ul>
-          <li><b>同じ Wi-Fi のスマホ・タブレットから描ける</b>（QR コードを読むだけ・何台でも同時に同じ絵を描けます）</li>
+          <li><b>同じ Wi-Fi のスマホ・タブレットから描ける</b>（QR コードを読んで、PC で「許可」を押すだけ・複数台で同じ絵を描けます）</li>
+          <li><b>つなぐ端末の権限を分けられます</b>（親 = すべて可・子 = 描くだけ／自分で作ったレイヤーだけ）。QR は起動のたびに変わる使い捨てで、押した時だけ表示されるので、配信に映りません</li>
           <li>筆圧・ペンの傾き・入り抜き（長さを px でも）・払い・手ブレ補正・後補正</li>
           <li>ブラシ 40 種以上・ウォッシュ（重ねても濃くならない線）・混色・紙の目</li>
           <li>レイヤー・フォルダ・クリッピング・マスク・調整レイヤー・ベクターレイヤー・テキスト</li>
@@ -87,7 +88,7 @@
         <ol>
           <li>ダウンロードした zip を右クリック →「すべて展開」で、好きな場所に展開します（zip の中から直接起動しないでください）。</li>
           <li>展開したフォルダの <code>SmartPaint.exe</code> をダブルクリックします。</li>
-          <li>スマホから描く時は、画面上の 📂 を押して出る QR コードを、同じ Wi-Fi のスマホで読み取ります。</li>
+          <li>スマホから描く時は、画面上の 📂 →「QR を表示」を押し、出た QR コードを同じ Wi-Fi のスマホで読み取ります。PC に出る「つなぎたい端末があります」で、「親で許可」か「子で許可」を押すと繋がります。</li>
         </ol>
       </div>
 
@@ -96,7 +97,7 @@
         <p>個人で作った無料のアプリには作者の電子署名が付いていないため、初めて起動する時にこの青い画面が出ます。
           <b>「詳細情報」→「実行」</b>を押すと起動します（2 回目からは出ません）。</p>
         <p style="margin-top:8px">ダウンロードしたファイルが本物か確かめたい時は、PowerShell で次を打ち、上の SHA256 と同じかを見てください。</p>
-        <span class="hash">Get-FileHash .\SmartPaint_2026.10.27.zip -Algorithm SHA256</span>
+        <span class="hash">Get-FileHash .\SmartPaint_2026.12.15.zip -Algorithm SHA256</span>
       </div>
 
       <div class="card">
@@ -138,7 +139,7 @@
         <ul>
           <li>PC とスマホの間の通信は暗号化されていません。<b>家の Wi-Fi で使ってください</b>。</li>
           <li>インターネットに公開（ポート開放）しないでください。</li>
-          <li>会社・学校・カフェなどの共有 Wi-Fi では、6 桁の合言葉を有効のまま使ってください。</li>
+          <li>会社・学校・カフェなどの共有 Wi-Fi では、心当たりのない端末の申し込みを「断る」にしてください（PC で許可を押すまで、他の端末は絵を見られません）。</li>
           <li>使っている部品の一覧は zip の中の <code>THIRD_PARTY_LICENSES.md</code>、各部品のライセンスの全文は <code>licenses</code> フォルダにあります。</li>
         </ul>
       </div>
